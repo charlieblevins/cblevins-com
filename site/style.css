@@ -1,0 +1,14 @@
+body {
+  max-width: 38rem;
+  margin: 20vh auto 0;
+  padding: 0 1.5rem 4rem;
+  font: 1.125rem/1.6 system-ui, sans-serif;
+}
+
+body.page {
+  margin-top: 4rem;
+}
+
+h1 {
+  line-height: 1.2;
+}
