@@ -14,6 +14,11 @@ header {
   border-bottom: 1px solid #8884;
 }
 
+header nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
 header img {
   display: block;
 }
