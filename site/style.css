@@ -1,6 +1,5 @@
 body {
-  max-width: 38rem;
-  margin: 0 auto;
+  margin: 0;
   padding: 1.5rem 1.5rem 4rem;
   font: 1.125rem/1.6 system-ui, sans-serif;
 }
@@ -23,6 +22,10 @@ header img {
   display: block;
 }
 
+main {
+  max-width: 38rem;
+}
+
 h1 {
   line-height: 1.2;
 }
@@ -36,4 +39,19 @@ h1 {
 
 .photo {
   border-radius: 50%;
+}
+
+/* Wide windows: logo in the left margin, nav and content share one left edge */
+@media (min-width: 50rem) {
+  header {
+    justify-content: flex-start;
+  }
+
+  header > a {
+    width: 8rem;
+  }
+
+  main {
+    margin-left: 8rem;
+  }
 }
